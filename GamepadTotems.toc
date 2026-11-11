@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Gamepad Totems
+## Notes: Shaman totem bar for the gamepad UI, with editable Call of the Elements / Ancestors / Spirits loadouts.
+## Author: engfors
+## Version: 1.0.0
+## SavedVariables: GamepadTotemsDB
+## SavedVariablesPerCharacter: GamepadTotemsCharDB
+## IconTexture: Interface\Icons\Spell_Shaman_DropAll_01
+## AddonCompartmentFunc: GamepadTotems_OnCompartmentClick
+## AddonCompartmentFuncOnEnter: GamepadTotems_OnCompartmentEnter
+## AddonCompartmentFuncOnLeave: GamepadTotems_OnCompartmentLeave
+
+Core.lua
+Widgets.lua
+Bar.lua
+Editor.lua
+Minimap.lua

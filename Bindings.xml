@@ -1,0 +1,6 @@
+<Bindings>
+	<Binding name="CLICK GPTotemsCall:LeftButton" header="GAMEPADTOTEMS" category="ADDONS"/>
+	<Binding name="CLICK GPTotemsToggle:LeftButton" category="ADDONS"/>
+	<Binding name="CLICK GPTotemsNextCall:LeftButton" category="ADDONS"/>
+	<Binding name="CLICK GPTotemsApply:LeftButton" category="ADDONS"/>
+</Bindings>
