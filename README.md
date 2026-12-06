@@ -47,6 +47,10 @@ The same actions are also listed under **Key Bindings → AddOns → Gamepad Tot
 | `/gpt macros` | Create or update the gamepad macros |
 | `/gpt minimap` | Show or hide the minimap button |
 
+## BindForge
+
+Gamepad Totems registers itself in the shared `BindForgeAdapters` table (see `Adapter.lua`), so the BindForge addon can back up and restore its settings (bar lock, scale, position, minimap button, selected Call), list its key binding actions and create its macros. It's optional: without BindForge installed, nothing reads it.
+
 ## Notes
 
 - Editing loadouts is only possible out of combat, as with Blizzard's own totem bar.

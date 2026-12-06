@@ -7,6 +7,7 @@ exclude_files = { ".luacheckrc", ".github/**" }
 globals = {
 	"GamepadTotemsDB",
 	"GamepadTotemsCharDB",
+	"BindForgeAdapters",
 	"GamepadTotems_OnCompartmentClick",
 	"GamepadTotems_OnCompartmentEnter",
 	"GamepadTotems_OnCompartmentLeave",
