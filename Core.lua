@@ -3,7 +3,7 @@
 -- events and the slash command. Loadouts live server-side in those action
 -- slots, so nothing about them is saved here.
 
-local ADDON, ns = ...
+local _, ns = ...
 
 -- Addon compartment entry points (named in the TOC). Defined before the class
 -- gate so a non-Shaman clicking the entry gets a message, not a Lua error.

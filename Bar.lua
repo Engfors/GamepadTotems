@@ -163,9 +163,9 @@ end)
 mover:Hide()
 
 function Bar:SetUnlocked(on)
-	if not on then Bar:StopMovingOrSizing() end
+	if not on then self:StopMovingOrSizing() end
 	mover:SetShown(on)
-	if on and not InCombatLockdown() then Bar:Show() end
+	if on and not InCombatLockdown() then self:Show() end
 end
 
 -------------------------------------------------------------------------------
