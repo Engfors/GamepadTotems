@@ -2,7 +2,7 @@
 
 All notable changes to Gamepad Totems are listed here. Versions follow the git tags that the release workflow builds from.
 
-## [Unreleased]
+## [1.0.1]
 
 ### Added
 - Release packaging: `.pkgmeta`, a GitHub Actions workflow that builds the addon zip with the BigWigs packager on version tags, and this changelog.
