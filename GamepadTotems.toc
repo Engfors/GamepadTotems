@@ -2,7 +2,7 @@
 ## Title: Gamepad Totems
 ## Notes: Shaman totem bar for the gamepad UI, with editable Call of the Elements / Ancestors / Spirits loadouts.
 ## Author: engfors
-## Version: 1.0.0
+## Version: @project-version@
 ## SavedVariables: GamepadTotemsDB
 ## SavedVariablesPerCharacter: GamepadTotemsCharDB
 ## IconTexture: Interface\Icons\Spell_Shaman_DropAll_01
