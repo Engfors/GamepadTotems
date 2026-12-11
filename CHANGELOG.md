@@ -2,6 +2,11 @@
 
 All notable changes to Gamepad Totems are listed here. Versions follow the git tags that the release workflow builds from.
 
+## [Unreleased]
+
+### Added
+- Optional BindForge adapter (`BindForgeAdapters.GamepadTotems`): exports and imports the bar and minimap settings and the selected Call, and declares the four key binding actions and the gamepad macros.
+
 ## [1.0.1]
 
 ### Added

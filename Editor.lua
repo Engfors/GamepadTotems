@@ -75,6 +75,7 @@ local MACROS = {
 	{ name = "GPT Next Call", body = "/click GPTotemsNextCall", spell = ns.CALLS[2] },
 	{ name = "GPT Apply",     body = "/click GPTotemsApply",    spell = ns.CALLS[3], onlyIfBlocked = true },
 }
+ns.MACROS = MACROS
 
 function ns.CreateMacros()
 	if InCombatLockdown() then return ns.Print("can't create macros in combat.") end
